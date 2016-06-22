@@ -1,1 +1,0 @@
-[Git in Visual Studio](https://blogs.msdn.microsoft.com/visualstudioalm/2013/02/06/create-connect-and-publish-using-visual-studio-with-git/)
