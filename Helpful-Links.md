@@ -5,4 +5,5 @@
 
 [Create, Connect, and Publish using Visual Studio with Git](https://blogs.msdn.microsoft.com/visualstudioalm/2013/02/06/create-connect-and-publish-using-visual-studio-with-git/)
 
-Using Git locally with a project that you are coding alone is fairly straightforward. 
+Helpful GitHub tutorials:  
+[GitHub Guides](https://guides.github.com/)
