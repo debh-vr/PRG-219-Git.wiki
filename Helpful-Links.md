@@ -1,3 +1,5 @@
+[A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)  
+Great information about how Git might be implemented in a collaborative work environment.
 
 [Share your code with Git and Visual Studio 2013](https://www.visualstudio.com/en-us/docs/git/share-your-code-in-git-vs-2013)  
 
