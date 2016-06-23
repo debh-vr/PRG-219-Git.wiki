@@ -14,7 +14,7 @@ Great information about how Git might be implemented in a collaborative work env
 Helpful GitHub tutorials:  
 [GitHub Guides](https://guides.github.com/)
 
-"If you’ve given up on understanding how to use GitHub, this article is for you."
+"If you’ve given up on understanding how to use GitHub, this article is for you."  
 [GitHub For Beginners: Don’t Get Scared, Get Started](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)  
 
 [GitHub For Beginners: Commit, Push And Go](http://readwrite.com/2013/10/02/github-for-beginners-part-2/)
