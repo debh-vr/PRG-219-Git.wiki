@@ -1,4 +1,6 @@
-[Git Documentation}(https://git-scm.com/doc)  
+[Git Documentation](https://git-scm.com/doc)  
+
+[A beginner's guide to GitHub](https://opensource.com/life/15/2/beginners-guide-github)
 
 Great information about how Git might be implemented in a collaborative work environment:  
 [A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)  
