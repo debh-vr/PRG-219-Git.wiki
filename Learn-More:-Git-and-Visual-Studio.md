@@ -6,5 +6,5 @@
 
 [Create, Connect, and Publish using Visual Studio with Git](https://blogs.msdn.microsoft.com/visualstudioalm/2013/02/06/create-connect-and-publish-using-visual-studio-with-git/)
 
-Notice how the Solution Explorer shows committed (My Project), changed but not committed (Form1.vb), and added but not committed (Test.vb) files:  
+Notice how the Solution Explorer shows committed (My Project: lock icon), changed but not committed (Form1.vb: red checkmark icon), and added but not committed (Test.vb: green plus icon) files:  
 ![](https://github.com/debh-vr/PRG-251-Git/blob/master/Screen%20Shot%2006-27-16%20at%2002.12%20PM.PNG)
