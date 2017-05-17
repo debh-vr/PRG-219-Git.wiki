@@ -3,6 +3,7 @@
 [A beginner's guide to GitHub](https://opensource.com/life/15/2/beginners-guide-github)
 
 [Intro to Distributed Version Control (_Illustrated_)](https://betterexplained.com/articles/intro-to-distributed-version-control-illustrated/)
+Example code is Mercurical (rather than Git)
 
 Great information about how Git might be implemented in a collaborative work environment:  
 [A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)  
