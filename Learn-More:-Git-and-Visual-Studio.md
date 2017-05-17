@@ -1,6 +1,6 @@
 [Git in Visual Studio](https://git-scm.com/book/en/v2/Git-in-Other-Environments-Git-in-Visual-Studio)  
 
-[Share your code with Git and Visual Studio 2013](https://www.visualstudio.com/en-us/docs/git/share-your-code-in-git-vs-2013)  
+[Share your code with Git and Visual Studio](https://www.visualstudio.com/en-us/docs/git/share-your-code-in-git-vs)  
 
 [Getting Started with Git in Visual Studio and Team Foundation Service](https://blogs.msdn.microsoft.com/visualstudioalm/2013/01/30/getting-started-with-git-in-visual-studio-and-team-foundation-service/)  
 
