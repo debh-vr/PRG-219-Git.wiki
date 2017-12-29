@@ -6,7 +6,7 @@ _To set up the local repository_
 
 ### Connect Visual Studio to remote repo
 
-1. In Visual Studio Team Explorer Connect window (Manage Connections), GitHub section:
+1. In Visual Studio Team Explorer Connect window (Manage Connections), GitHub section:<br />
    Sign in (to GitHub)
 1. After each local commit, you must sync <br />
    The first time you sync a new project, you will be asked to publish to GitHub.<br />
